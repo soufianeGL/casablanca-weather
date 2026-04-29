@@ -1,0 +1,7 @@
+{
+  "env": {
+    "NEXT_PUBLIC_OPENWEATHERMAP_API_KEY": "@openweathermap_api_key"
+  },
+  "buildCommand": "next build",
+  "installCommand": "npm install"
+}
